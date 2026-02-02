@@ -19,7 +19,6 @@ This wiki provides a comprehensive guide for the **go-sdk** and the **EventProce
 ### 🏗️ Operations & Integration
 - [Integration Guide](Integration-Guide) - Connecting with TI platforms, Slack, JIRA, and more.
 - [Performance & Troubleshooting](Performance-&-Troubleshooting) - Optimization tips and debugging common issues.
-- [Scaling & Maintenance](Scaling-and-Maintenance) - How to grow the system and handle upgrades.
 
 ### 💻 Developer Resources
 - [Playground](Playground) - Testing rules and filters in an isolated environment.
