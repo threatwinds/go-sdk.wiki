@@ -21,7 +21,7 @@ This guide outlines the standard process for creating and deploying new detectio
 4. **Enrichment**: Add `dynamic` steps for geolocation or TI lookups.
 5. **Sanitization**: Remove temporary or highly redundant fields in the `log.*` namespace to optimize storage.
    > **Note**: The `raw` field is protected for auditing purposes and cannot be removed.
-6. **Testing**: Use the Playground or deploy to a dev environment and check the "Log Explorer" to ensure fields appear correctly.
+6. **Testing**: Use the [Playground](Playground) or deploy to a dev environment and use [log-pusher](Tools-Reference#log-pusher) to ingest test logs and check results.
 
 ## Debugging Tips
 

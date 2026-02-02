@@ -22,6 +22,7 @@ This wiki provides a comprehensive guide for the **go-sdk** and the **EventProce
 
 ### 💻 Developer Resources
 - [Playground](Playground) - Testing rules and filters in an isolated environment.
+- [Tools Reference](Tools-Reference) - Utilities like log-pusher and opensearch-fetcher.
 - [Custom Plugin Development](Custom-Plugin-Development) - Building your own Go-based plugins using the go-sdk.
 - [Best Practices](Best-Practices) - Guidelines for high-quality detection logic.
 - [Community Resources](Community-Resources) - Getting help and contributing.
