@@ -34,6 +34,7 @@ Correlation rules look back in time to find patterns across multiple events. If 
 - **Logic**: The alert is ONLY created if the `count` of found events matches the threshold within the `within` window.
 - **indexPattern**: Usually `v11-log-*` for events.
 - **with**: Defines the search filters. You can use values from the *triggering* event using `{{.path}}`.
+- **within**: A Go `time.Duration` string (e.g., `5m`, `1h`, `12h`). Go durations do not support days; use hours instead (e.g., `24h` for one day, `168h` for seven days).
 
 ### 3. Guidelines: When to use Correlation?
 
@@ -81,7 +82,7 @@ The **Impact Score** of an alert is calculated as the **maximum value** among it
   # Correlation: Find FAILURES from the same address
   correlation:
     - indexPattern: v11-log-*
-      within: now-12h
+      within: "12h"
       count: 5
       with:
         - field: origin.ip.keyword
