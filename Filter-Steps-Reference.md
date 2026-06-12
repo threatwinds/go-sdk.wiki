@@ -1,4 +1,4 @@
-This page provides a detailed reference for all 12 transformation steps available in the EventProcessor parsing pipeline.
+This page provides a detailed reference for all 13 transformation steps available in the EventProcessor parsing pipeline.
 
 ## 1. json
 Parses a JSON string and extracts its keys.
@@ -173,4 +173,15 @@ Discards the log immediately.
   ```yaml
   - drop:
       where: equals("origin.ip", "127.0.0.1")
+  ```
+
+## 13. xml
+Parses an XML string and extracts its elements and attributes into flat keys.
+- **Fields**: `source` (Required), `where` (Optional CEL condition).
+- **Placement**: All extracted keys are **automatically prefixed** with `log.`. Nested elements produce dot-separated paths. Attributes become sibling fields. Text content becomes `.content`. Sibling elements with the same tag are indexed (e.g., `items.item.0`, `items.item.1`).
+- **Example**:
+  ```yaml
+  - xml:
+      source: raw
+      where: 'contains(raw, "<")'
   ```

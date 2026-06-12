@@ -5,7 +5,7 @@ The EventProcessor is a high-performance engine that orchestrates the data pipel
 
 ### Parsing Plugins (Built-in)
 Atomic steps used in filters to structure data.
-- **Data Extraction**: `json`, `kv`, `csv`, `grok`.
+- **Data Extraction**: `json`, `kv`, `csv`, `xml`, `grok`.
 - **Transformation**: `rename`, `cast`, `reformat`, `trim`, `add`.
 - **Control**: `delete`, `drop`.
 
