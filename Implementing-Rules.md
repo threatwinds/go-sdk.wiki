@@ -77,7 +77,7 @@ The **Impact Score** of an alert is calculated as the **maximum value** among it
     availability: 0
   
   # Trigger: A SUCCESSFUL login
-  where: 'equals("action", "login") && equals("actionResult", "success")'
+   where: 'equals("action", "login") && equals("actionResult", "succeeded")'
 
   # Correlation: Find FAILURES from the same address
   correlation:
@@ -88,9 +88,9 @@ The **Impact Score** of an alert is calculated as the **maximum value** among it
         - field: origin.ip.keyword
           operator: filter_term
           value: '{{.origin.ip}}' # Use the IP from the success event
-        - field: actionResult.keyword
-          operator: filter_term
-          value: 'failure'
+         - field: actionResult.keyword
+           operator: filter_term
+           value: 'failed'
 
   deduplicateBy: [adversary.ip, adversary.user]
 ```
